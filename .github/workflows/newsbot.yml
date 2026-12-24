@@ -1,8 +1,8 @@
 name: Mascot Newsbot
 
 on:
-  schedule:
-    - cron: "*/30 * * * *"      # ทุก 30 นาที ตลอดวัน (ช่วงไม่รบกวนตั้งใน config.yaml)
+  # schedule:
+  #   - cron: "*/30 * * * *"      # ทุก 30 นาที ตลอดวัน (ช่วงไม่รบกวนตั้งใน config.yaml)
   workflow_dispatch:            # ปุ่ม "Run workflow" สำหรับกดรันเอง
     inputs:
       command:
